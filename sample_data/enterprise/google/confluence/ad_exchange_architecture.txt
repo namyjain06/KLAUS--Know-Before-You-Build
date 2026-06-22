@@ -1,0 +1,15 @@
+Title: Ad Exchange Protocol & Architecture
+Document ID: CONF-GOOG-001
+Last Modified: 2026-05-10
+Author: Elena Rostova
+
+Overview:
+Technical architecture for the ultra-low latency Google Ad Exchange RTB system.
+
+Key Design Patterns:
+1. Low Latency: Our hard constraint is that the entire bidding auction must complete in under 50ms (including network roundtrip).
+2. Shared Memory: Communication between the intake network thread and the bidding logic workers is handled via lock-free shared memory rings.
+3. Thread Contention: Standard OS mutexes are too slow. We use atomic compare-and-swap (CAS) spinlocks for synchronization.
+
+Lessons Learned:
+- Thread lock contention can kill throughput. When we deployed standard mutex locks, latency spiked to 200ms during peak advertising hours. Replacing them with atomic spinlocks brought 99th percentile latency down to 4ms.

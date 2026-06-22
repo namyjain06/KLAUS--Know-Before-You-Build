@@ -1,0 +1,13 @@
+Title: Google Cloud Logger Design Document
+Document ID: CONF-GOOG-002
+Last Modified: 2026-04-02
+Author: David Chen
+
+Overview:
+Design specifications for the client-side Cloud Logging library.
+
+Buffer Details:
+- The logger must not introduce latency to the main application path.
+- All logs are written to an in-memory ring buffer (default capacity: 10,000 items).
+- A background worker flushes the buffer to Google Cloud PubSub every 500ms or when the buffer is 80% full.
+- Under heavy load, if the buffer fills up completely, a policy must decide whether to drop logs or block the caller. By default, it drops logs and increments a `dropped_logs` metric to prevent application lockup.

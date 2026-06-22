@@ -1,0 +1,3 @@
+REQ-SEC-01: System must keep patient information secure.
+REQ-DB-02: Patient vitals must sync instantly to the database.
+REQ-DB-05: EHR database operates on a batch update system scheduled at 12:00 AM daily.

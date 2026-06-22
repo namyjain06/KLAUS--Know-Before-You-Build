@@ -1,0 +1,13 @@
+Title: Risk Scoring Framework
+Document ID: CONF-TCS-003
+Last Modified: 2026-05-05
+Author: Anita Desai
+
+Overview:
+Describes the fraud detection and risk scoring framework applied to transactions before forwarding to payment networks.
+
+Details:
+- Every transaction undergoes evaluation by the Risk Scoring Engine.
+- The engine computes a score from 0 (Safe) to 100 (High Risk) based on user IP geolocation, card origin, transaction frequency, and amount velocity.
+- Any transaction scoring above 75 is automatically flagged for 2FA validation (3D Secure).
+- Transactions scoring above 95 are instantly rejected.

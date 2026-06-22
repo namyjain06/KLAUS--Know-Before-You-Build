@@ -1,0 +1,4 @@
+name,frontend,backend,database,deployment
+Modern SaaS,React,FastAPI,PostgreSQL,Docker
+Healthcare System,React,Django,MySQL,AWS
+IoT Platform,Angular,NodeJS,MongoDB,Azure

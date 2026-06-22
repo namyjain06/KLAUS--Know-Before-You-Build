@@ -1,0 +1,18 @@
+Title: Payment Gateway Design
+Document ID: CONF-TCS-002
+Last Modified: 2026-03-15
+Author: Rahul Sharma
+
+Overview:
+Design document for the Unified Payments Platform core transaction processing engine.
+
+Key Modules:
+1. Core Payment Processor: Integrates with major acquiring networks. Written in Java Spring Boot.
+2. Invoice Module: Handles automatic invoice generation post-authorization.
+3. Refund Service: Coordinates refund lifecycle.
+4. Transaction Logger: Low-latency audit trail recorder.
+
+Security Standards:
+- PCI-DSS compliant tokenization.
+- SSL/TLS for all transit data.
+- API requests must contain a valid HMAC-SHA256 signature in headers.

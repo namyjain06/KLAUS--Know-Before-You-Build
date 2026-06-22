@@ -1,0 +1,27 @@
+SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+PROJECT: Smart Payment Gateway Platform
+VERSION: 1.0.0
+DATE: 2026-06-20
+
+1. INTRODUCTION
+This document specifies the functional and non-functional requirements for the Smart Payment Gateway Platform. The platform provides merchants with transaction authorization, invoicing, refunds, and user account management.
+
+2. CORE MODULES
+
+2.1 Payment Gateway & Authorization
+- REQ-PG-001: The system shall process credit card payments including Visa, MasterCard, and American Express.
+- REQ-PG-002: System should be fast. Users must not experience delays during checkout.
+- REQ-PG-003: The payment engine must operate under an offline mode to allow queuing transactions when internet connections are lost.
+- REQ-PG-004: Internet is mandatory for all transaction steps. No operation can proceed without active connection to acquiring bank endpoints.
+
+2.2 Refund Processing
+- REQ-RF-001: Merchants shall be able to initiate full or partial refunds for completed transactions.
+- REQ-RF-002: Refunds must be processed within a workflow that logs historical reasons and updates bank balances.
+
+2.3 Invoice Generation
+- REQ-INV-001: The platform shall automatically generate a PDF invoice upon successful completion of a payment.
+- REQ-INV-002: Invoices must be sent to customer emails and made available in the merchant portal.
+
+2.4 User Accounts & Security
+- REQ-SEC-001: Users must register with a username and password.
+- REQ-SEC-002: The system shall support a Password Reset feature. When users forget their password, they can trigger a reset link from the login page.

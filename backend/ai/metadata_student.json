@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Smart Parking System",
+    "type": "student_project"
+  },
+  {
+    "name": "Hospital Management System",
+    "type": "student_project"
+  },
+  {
+    "name": "Food Delivery App",
+    "type": "student_project"
+  },
+  {
+    "name": "AI Resume Screener",
+    "type": "student_project"
+  },
+  {
+    "name": "Inventory Management System",
+    "type": "student_project"
+  },
+  {
+    "name": "E Learning Platform",
+    "type": "student_project"
+  },
+  {
+    "name": "JWT Authentication",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Payment Gateway Integration",
+    "type": "reusable_component"
+  },
+  {
+    "name": "QR Authentication",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Notification Service",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Booking Service",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Recommendation Engine",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Invoice Generator",
+    "type": "reusable_component"
+  },
+  {
+    "name": "Modern SaaS",
+    "type": "reference_architecture"
+  },
+  {
+    "name": "Healthcare System",
+    "type": "reference_architecture"
+  },
+  {
+    "name": "IoT Platform",
+    "type": "reference_architecture"
+  }
+]

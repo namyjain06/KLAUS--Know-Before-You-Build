@@ -1,0 +1,11 @@
+Users can register.
+
+Users can login.
+
+Users can pay online.
+
+The system should be fast.
+
+Internet connection is mandatory.
+
+Offline mode should be supported.

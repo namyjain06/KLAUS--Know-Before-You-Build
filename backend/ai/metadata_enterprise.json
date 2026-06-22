@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Unified Payments Platform",
+    "type": "github_repository"
+  },
+  {
+    "name": "Wallet Management System",
+    "type": "github_repository"
+  },
+  {
+    "name": "Fraud Detection Engine",
+    "type": "github_repository"
+  },
+  {
+    "name": "Refund Workflow",
+    "type": "jira_epic"
+  },
+  {
+    "name": "Invoice Service",
+    "type": "jira_epic"
+  },
+  {
+    "name": "Balance Synchronization",
+    "type": "jira_epic"
+  },
+  {
+    "name": "Refund Processing Architecture",
+    "type": "confluence_document"
+  },
+  {
+    "name": "Payment Gateway Design",
+    "type": "confluence_document"
+  },
+  {
+    "name": "Risk Scoring Framework",
+    "type": "confluence_document"
+  }
+]

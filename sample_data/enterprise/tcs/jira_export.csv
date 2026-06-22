@@ -1,0 +1,9 @@
+project_name,epic_name,issue_type,summary,description,assignee,status,resolution_date
+Payment Gateway Modernization,Refund Workflow,Story,Generate Refund Invoice API,Develop REST API endpoint to generate PDF invoices for processed refunds.,Rahul Sharma,Closed,2026-04-12
+Payment Gateway Modernization,Refund Workflow,Task,Configure Refund Retries,Setup automated retry mechanism for failed refund requests during peak traffic.,Rahul Sharma,Closed,2026-04-15
+Payment Gateway Modernization,Refund Workflow,Bug,Fix Refund Peak Traffic Failures,Refunds failed during peak traffic due to database lock escalation. Solved by decoupling database updates using RabbitMQ/SQS.,Rahul Sharma,Closed,2026-05-01
+Payment Gateway Modernization,Transaction Security,Story,Risk Scoring Integration,Integrate real-time fraud checking and risk scoring engine to analyze credit cards.,Priya Patel,Closed,2026-05-10
+Retail Logistics,Fleet Telemetry,Story,Telemetry Consumer,Write Kafka consumer to process GPS coordinates from 10k trucks simultaneously.,Priya Patel,Closed,2026-05-20
+Retail Logistics,Route Optimization,Story,Route Calculator,Implement Dijkstra-based route planner for delivery vehicles.,Amit Verma,Closed,2026-05-25
+Core Banking,Security Audit,Story,Ledger Cryptographic Audit,Implement Merkle tree verification of the transaction ledger to prevent tampering.,Anita Desai,Closed,2026-06-05
+Customer Support,AI Assistant,Story,Context Memory Retention,Implement Redis cache to persist user session context up to 30 minutes in FastAPI.,Vikram Singh,Closed,2026-06-12

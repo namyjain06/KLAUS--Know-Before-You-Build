@@ -1,0 +1,8 @@
+project_name,epic_name,issue_type,summary,description,assignee,status,resolution_date
+Google Pay API,Payment Pipelines,Story,Implement Android Tap-to-Pay API,Integrate NFC credential exchange and secure element APIs.,John Doe,Closed,2026-03-10
+Google Pay API,Payment Pipelines,Task,Write Payment API Mock Stub,Create local stub server for mocking credit card processor API responses.,John Doe,Closed,2026-03-18
+YouTube Creator,Metrics Aggregation,Story,Create Realtime Views Aggregator,Build Apache Beam batch/stream job to aggregate YouTube views in 5-second intervals.,Sarah Connor,Closed,2026-04-05
+Google Cloud Logger,SDK Scaffolding,Story,Implement Log Buffer Queue,Build lock-free ring buffer for log messages to prevent blocking the main thread.,David Chen,Closed,2026-04-20
+Smart Bidding ML,Model Integration,Story,TensorFlow Model Warmup,Add model warmup runs on startup to avoid initial latency spike (cold start) during inference.,Alex Mercer,Closed,2026-05-15
+Ad Exchange RTB,Low Latency RTB,Story,Ultra Low Latency RTB Exchange,Achieve sub-10ms match time using shared memory ring buffers.,Elena Rostova,Closed,2026-05-30
+Ad Exchange RTB,Low Latency RTB,Bug,Fix Thread Lock Contention in RTB,RTB threads blocking during high transaction volumes. Solved by replacing mutex locks with atomic spinlocks.,Alex Mercer,Closed,2026-06-02

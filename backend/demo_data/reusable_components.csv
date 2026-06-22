@@ -1,0 +1,8 @@
+component_name,category,description
+JWT Authentication,Security,Middleware handler parsing authorization headers and verifying HS256 signatures.
+Payment Gateway Integration,Payments,API integration adapter processing checkout configurations via Stripe and PayPal.
+QR Authentication,Security,Security helper module rendering encrypted verification ticket matrices.
+Notification Service,Communication,RabbitMQ consumer sending automated email triggers and SMS notifications.
+Booking Service,Scheduling,Scheduler engine blocking concurrent database record lock writes to prevent double-booking.
+Recommendation Engine,Machine Learning,Dynamic cosine-similarity model suggesting related catalog assets based on search logs.
+Invoice Generator,Finance,Scheduled batch processor compiling transaction receipts and exporting PDF templates.

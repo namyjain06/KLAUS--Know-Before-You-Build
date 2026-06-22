@@ -1,0 +1,4 @@
+REQ-PG-002: System should be fast. Users must not experience delays during checkout.
+REQ-PG-003: supports offline mode to queue transactions.
+REQ-PG-004: Internet is mandatory for all transaction steps. No operation can proceed without active connection.
+REQ-SEC-002: Customer Password Reset workflow. Users can trigger a reset link from the login page.

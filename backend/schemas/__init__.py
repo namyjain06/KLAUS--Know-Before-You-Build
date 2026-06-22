@@ -1,0 +1,31 @@
+from backend.schemas.student import (
+    StudentProjectBase,
+    StudentProjectCreate,
+    StudentProjectResponse,
+    ReusableComponentBase,
+    ReusableComponentCreate,
+    ReusableComponentResponse,
+    ReferenceArchitectureBase,
+    ReferenceArchitectureCreate,
+    ReferenceArchitectureResponse
+)
+from backend.schemas.enterprise import (
+    OrganizationBase,
+    OrganizationResponse,
+    GitHubRepositoryBase,
+    GitHubRepositoryResponse,
+    GitHubContributorBase,
+    GitHubContributorResponse,
+    JiraProjectBase,
+    JiraProjectResponse,
+    JiraEpicBase,
+    JiraEpicResponse,
+    JiraStoryBase,
+    JiraStoryResponse,
+    ConfluenceDocumentBase,
+    ConfluenceDocumentResponse,
+    AuditFindingBase,
+    AuditFindingResponse,
+    AuditReportBase,
+    AuditReportResponse
+)

@@ -1,0 +1,7 @@
+repository_name,description,contributor,commits,pull_requests,prs_reviewed,technologies,reusable_assets
+open-payment-sdk,An open-source payment SDK wrapper integrating Stripe and PayPal for quick setups.,DevXYZ,40,8,12,"TypeScript, Node.js","payment-widget, stripe-adapter"
+open-payment-sdk,An open-source payment SDK wrapper integrating Stripe and PayPal for quick setups.,CodeMaster,5,1,1,"TypeScript, Node.js","payment-widget, stripe-adapter"
+react-billing-dashboard,Interactive React dashboard UI displaying invoice logs and monthly sales graphs.,FrontendGamer,70,15,10,"JavaScript, React, TailwindCSS","InvoiceTable, LineChartWidget"
+react-billing-dashboard,Interactive React dashboard UI displaying invoice logs and monthly sales graphs.,DevXYZ,10,2,2,"JavaScript, React, TailwindCSS","InvoiceTable, LineChartWidget"
+auth-security-guard,"Lightweight authentication library providing JWT tokens, session security, and OAuth integrations.",SecWizard,90,14,35,"Go, JWT, OAuth2","AuthMiddleware, JWTVerifier"
+node-simple-logger,Basic console JSON logger with colorized stdout outputs and simple file writer.,CodeMaster,30,5,3,"JavaScript, Node.js","ConsoleWriter, FileRotator"

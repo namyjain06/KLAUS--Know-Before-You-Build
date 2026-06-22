@@ -1,0 +1,12 @@
+Title: Smart Bidding Engine - Post-Mortem & Meeting Minutes
+Document ID: CONF-GOOG-003
+Last Modified: 2026-05-22
+Author: Alex Mercer
+
+Participants: Alex Mercer, Sarah Connor, Elena Rostova
+
+Discussion:
+1. ML Inference Latency: On startup, the first few hundred prediction requests experienced response times of >100ms.
+   - Root Cause: JIT compilation and TensorFlow model graph loading (cold start).
+   - Solution: Implemented a Model Warmup Hook that runs 500 synthetic prediction requests through the model before marking the service as healthy.
+2. Feature Store Syncer: Optimized the gRPC feature synchronization pipeline.

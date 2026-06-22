@@ -1,0 +1,7 @@
+project_name,domain,description,tech_stack
+Smart Parking System,IoT / Urban Logistics,IoT-enabled parking reservation platform tracking slots via telemetry and microservices.,"React, FastAPI, PostgreSQL"
+Hospital Management System,Healthcare,"Patient portal, dynamic booking queue system, and EHR record storage synchronization.","React, Django, MySQL"
+Food Delivery App,Logistics / E-Commerce,Real-time order dispatch and driver tracking map systems on React Native and Node.js.,"Angular, NodeJS, MongoDB"
+AI Resume Screener,Human Resources / ML,NLP parsing interface scanning uploaded PDF CVs against benchmark job scopes.,"React, Flask, PyTorch"
+Inventory Management System,Retail / Supply Chain,"Live inventory tracker managing stocks, alerts triggers, and barcode checkins.","Vue, Express, PostgreSQL"
+E Learning Platform,Education,Video stream dispatcher and student progress dashboard recording test metrics.,"React, NestJS, MongoDB"

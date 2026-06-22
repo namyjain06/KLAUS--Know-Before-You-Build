@@ -1,0 +1,4 @@
+title,summary
+Refund Processing Architecture,Retry strategy for failed refunds during traffic peaks.
+Payment Gateway Design,Architecture for payment routing routing paths and acquire integration.
+Risk Scoring Framework,Fraud detection pipeline computing transaction anomaly thresholds.
